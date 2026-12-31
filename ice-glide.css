@@ -1,0 +1,23 @@
+:root {
+  color-scheme: light;
+  color: #14334a;
+  background: #edf7ff;
+  font: 1rem/1.65 system-ui, sans-serif;
+}
+body { margin: 0; }
+main {
+  box-sizing: border-box;
+  width: min(100%, 48rem);
+  margin: 0 auto;
+  padding: 2rem clamp(1rem, 5vw, 3rem) 3rem;
+  background: white;
+  min-height: 100vh;
+}
+header { border-bottom: 1px solid #b7d9ea; margin-bottom: 1.5rem; }
+.brand { color: #075a82; font-weight: 700; margin: 0; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; margin: 0.2em 0 0.55em; }
+h2 { font-size: 1.25rem; margin-top: 1.6em; line-height: 1.35; }
+p { margin: 0.65em 0; }
+a { color: #075a82; text-underline-offset: 0.18em; }
+a:focus-visible { outline: 2px solid #075a82; outline-offset: 3px; }
+footer { border-top: 1px solid #b7d9ea; margin-top: 2rem; padding-top: 1rem; }
